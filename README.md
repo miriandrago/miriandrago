@@ -3,7 +3,7 @@
 **Meteorologist working on applied AI and data science for aviation and weather risk.**
 BSc Meteorology (UFPA) · MSc student, Aeronautical Infrastructure Engineering (ITA) · Brazil
 
-I build reproducible, well-tested analyses where weather data meets operational decisions, and I document what doesn't work as carefully as what does.
+I build reproducible analyses where weather data meets operational decisions.
 
 ## Featured projects
 

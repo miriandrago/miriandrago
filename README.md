@@ -3,7 +3,7 @@
 **Meteorologist working on applied AI and data science for aviation and weather risk.**
 BSc Meteorology (UFPA) · MSc student, Aeronautical Infrastructure Engineering (ITA) · Brazil
 
-I build reproducible analyses where weather data meets operational decisions.
+I combine statistical modelling and applied AI to turn weather data into operational decisions.
 
 ## Featured projects
 
@@ -18,7 +18,10 @@ AI exam-grading agent built with n8n and an LLM: PDF upload, structured JSON gra
 
 ## What I work with
 
-Python · SQL · R · SQLite · Extreme-value statistics · n8n · Looker Studio · Excel / Microsoft 365
+**Data and statistics:** Python (pandas, NumPy, SciPy, Matplotlib) · SQL · SQLite · R · Extreme-value statistics (GPD, bootstrap) · Probabilistic forecasting evaluation · XGBoost
+**Applied AI:** LLM prompting and evaluation · Structured outputs · RAG · LangGraph · n8n automation · OpenAI API
+**Engineering:** Git · pytest · GitHub Actions · Docker · FastAPI · Streamlit
+**Reporting:** Looker Studio · Excel / Microsoft 365
 
 ## Open to
 
@@ -28,4 +31,4 @@ Python · SQL · R · SQLite · Extreme-value statistics · n8n · Looker Studio
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/miriandrago) · [ResearchGate](https://www.researchgate.net/profile/Mirian-Drago) · [miriandrago@gmail.com](mailto:miriandrago@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/miriandrago) · [ResearchGate](https://www.researchgate.net/profile/Mirian-Drago) 

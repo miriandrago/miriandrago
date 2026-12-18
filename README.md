@@ -18,10 +18,10 @@ AI exam-grading agent built with n8n and an LLM: PDF upload, structured JSON gra
 
 ## What I work with
 
-**Data and statistics:** Python (pandas, NumPy, SciPy, Matplotlib) · SQL · SQLite · R · Extreme-value statistics (GPD, bootstrap) · Probabilistic forecasting evaluation · XGBoost
-**Applied AI:** LLM prompting and evaluation · Structured outputs · RAG · LangGraph · n8n automation · OpenAI API
-**Engineering:** Git · pytest · GitHub Actions · Docker · FastAPI · Streamlit
-**Reporting:** Looker Studio · Excel / Microsoft 365
+- **Data and statistics:** Python (pandas, NumPy, SciPy, Matplotlib) · SQL · SQLite · R · Extreme-value statistics (GPD, bootstrap) · Probabilistic forecasting evaluation · XGBoost
+- **Applied AI:** LLM prompting and evaluation · Structured outputs · RAG · LangGraph · n8n automation · OpenAI API
+- **Engineering:** Git · pytest · GitHub Actions · Docker · FastAPI · Streamlit
+- **Reporting:** Looker Studio · Excel / Microsoft 365
 
 ## Open to
 

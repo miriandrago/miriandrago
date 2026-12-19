@@ -7,6 +7,9 @@ I combine statistical modelling and applied AI to turn weather data into operati
 
 ## Featured projects
 
+**[sbsj-weather-radar](https://github.com/miriandrago/miriandrago/tree/main/sbsj-weather-radar)**
+A radar echo moved away from São José dos Campos Airport while its edge stayed within 20 km. This Python notebook compares proximity and motion rules across 744 hours, with explicit handling of missing observations. [View the case](https://github.com/miriandrago/miriandrago/blob/main/sbsj-weather-radar/SBSJ_radar.ipynb).
+
 **[sbsj-wind-study](https://github.com/miriandrago/sbsj-wind-study)**
 Five years of real METAR data (33,106 observations) for São José dos Campos Airport: wind regime, runway 15/33 crosswind usability against the ICAO 95% reference, and extreme-wind return periods with bootstrap uncertainty. Includes a data-coverage audit. Python, SQLite, SQL.
 

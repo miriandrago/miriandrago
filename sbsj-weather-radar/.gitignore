@@ -1,7 +1,0 @@
-.cache/
-.ipynb_checkpoints/
-__pycache__/
-.venv/
-*.nc
-*.docx
-*.pdf
